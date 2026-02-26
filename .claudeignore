@@ -1,0 +1,24 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+.venv/
+venv/
+
+# Ignore output files
+*.svg
+*.png
+*.pdf
+*.eps
+
+# Ignore data files
+*.csv
+*.json
+
+# Ignore environment file
+.env
+
+# Ignore IDE files
+.vscode/
+.idea/

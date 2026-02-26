@@ -1,0 +1,24 @@
+# Scientific Figures Generator 依赖列表
+
+# 核心绘图库
+matplotlib>=3.7.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 高级可视化 (可选)
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# 统计分析 (可选)
+scipy>=1.10.0
+
+# SVG处理 (可选)
+svgwrite>=1.4.0
+cairosvg>=2.5.0  # 用于SVG转PNG
+
+# AI模型集成 (可选，根据需要安装)
+# anthropic>=0.18.0  # Claude API
+# openai>=1.0.0      # OpenAI API
+# deepseek           # DeepSeek API (如果可用)
